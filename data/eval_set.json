@@ -1,0 +1,93 @@
+[
+  {
+    "question": "If there's a second login step, how short can my password be?",
+    "expected_doc": "NIST.SP.800-63B-4.pdf",
+    "expected_page": 25,
+    "expected_phrase": "minimum of eight characters in length",
+    "type": "paraphrased"
+  },
+  {
+    "question": "Can a website force me to add symbols and capital letters?",
+    "expected_doc": "NIST.SP.800-63B-4.pdf",
+    "expected_page": 25,
+    "expected_phrase": "SHALL NOT impose other composition rules",
+    "type": "paraphrased"
+  },
+  {
+    "question": "If regular password resets aren't required, when is one forced?",
+    "expected_doc": "NIST.SP.800-63B-4.pdf",
+    "expected_page": 25,
+    "expected_phrase": "evidence that the authenticator has been",
+    "type": "paraphrased"
+  },
+  {
+    "question": "Is it fine to check only the first part of a long password?",
+    "expected_doc": "NIST.SP.800-63B-4.pdf",
+    "expected_page": 26,
+    "expected_phrase": "verify the entire submitted password",
+    "type": "tricky"
+  },
+  {
+    "question": "Can a one-time code be reused before it expires?",
+    "expected_doc": "NIST.SP.800-63B-4.pdf",
+    "expected_page": 35,
+    "expected_phrase": "accept a given OTP only once",
+    "type": "paraphrased"
+  },
+  {
+    "question": "How long should a time-based code stay valid?",
+    "expected_doc": "NIST.SP.800-63B-4.pdf",
+    "expected_page": 35,
+    "expected_phrase": "at least once every two minutes",
+    "type": "tricky"
+  },
+  {
+    "question": "Why can rearranging a password for easier phone typing weaken it?",
+    "expected_doc": "978-3-319-20376-8_9.pdf",
+    "expected_page": 4,
+    "expected_phrase": "restructuring the passwords in a predictable",
+    "type": "paraphrased"
+  },
+  {
+    "question": "Where should activity records be kept if the PC connects to a main server?",
+    "expected_doc": "nbsspecialpublication500-120.pdf",
+    "expected_page": 41,
+    "expected_phrase": "host is the proper location for",
+    "type": "tricky"
+  },
+  {
+    "question": "Who matters most in emergency planning when there's no central team?",
+    "expected_doc": "nbsspecialpublication500-120.pdf",
+    "expected_page": 35,
+    "expected_phrase": "contingency planning process is the individual",
+    "type": "tricky"
+  },
+  {
+    "question": "Which children are more likely to tell friends their passwords?",
+    "expected_doc": "usec2019_04-5_Choong_paper.pdf",
+    "expected_page": 4,
+    "expected_phrase": "share their passwords with friends more",
+    "type": "exact"
+  },
+  {
+    "question": "Do younger or older children more often help family remember passwords?",
+    "expected_doc": "usec2019_04-5_Choong_paper.pdf",
+    "expected_page": 6,
+    "expected_phrase": "Younger children rely more on their",
+    "type": "tricky"
+  },
+  {
+    "question": "What maximum password length should verifiers and CSPs permit?",
+    "expected_doc": "NIST.SP.800-63B-4.pdf",
+    "expected_page": 25,
+    "expected_phrase": "maximum password length of at least",
+    "type": "exact"
+  },
+  {
+    "question": "What percentage of younger children reported getting help from family members in remembering their passwords?",
+    "expected_doc": "usec2019_04-5_Choong_paper.pdf",
+    "expected_page": 6,
+    "expected_phrase": "35% of the younger children reported",
+    "type": "exact"
+  }
+]
